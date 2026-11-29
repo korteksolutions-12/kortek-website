@@ -1,13 +1,1 @@
-{
-  "name": "mulapet-security-website",
-  "version": "1.0.0",
-  "description": "Mulapet Security Services - Professional security website",
-  "scripts": {
-    "dev": "npx serve .",
-    "validate": "node validate.js"
-  },
-  "dependencies": {
-    "three": "^0.157.0",
-    "gsap": "^3.12.0"
-  }
-}
+{}
