@@ -3,117 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>Mulapet Security Services - Protecting People, Securing Businesses</title>
     <meta name="description" content="Mulapet Security Services provides professional security, logistics, facility management and corporate support services across Kenya. Manned guarding, CCTV, VIP protection, deliveries and more.">
-    <meta property="og:title" content="Home | Mulapet Security Services">
-    <meta property="og:description" content="Mulapet Security Services provides professional security, logistics, facility management and corporate support services across Kenya. Manned guarding, CCTV, VIP protection, deliveries and more.">
+    <meta property="og:title" content="Mulapet Security Services - Protecting People, Securing Businesses">
+    <meta property="og:description" content="Professional security, delivery, facility management and corporate support services across Kenya.">
     <meta property="og:type" content="website">
+    <meta property="og:image" content="https://kortek.co.ke/assets/images/mulapet-social.jpg">
     <link rel="stylesheet" href="css/style.css">
-    <script src="https://cdn.jsdelivr.net/npm/three@0.157.0/build/three.min.js"></script>
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
 </head>
 <body>
+    <!-- Header & Navigation -->
     <header class="header" role="banner">
         <div class="container">
-            <a href="index.html" class="logo" aria-label="Mulapet Security Services - Home">Mulapet Security Services</a>
+            <a href="index.html" class="logo">MULAPET</a>
             <nav class="nav" role="navigation" aria-label="Main navigation">
                 <ul class="nav__list" id="nav-list">
                     <li><a href="index.html" class="nav__link">Home</a></li>
-                    
+                    <li><a href="about-us.html" class="nav__link">About Us</a></li>
+                    <li><a href="our-services.html" class="nav__link">Our Services</a></li>
+                    <li><a href="security-solutions.html" class="nav__link">Security Solutions</a></li>
+                    <li><a href="contact-us.html" class="nav__link">Contact Us</a></li>
                 </ul>
                 <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-list">☰</button>
             </nav>
         </div>
     </header>
 
+    <!-- Hero Section -->
     <main class="main" role="main">
-        <section class="hero hero--3d" aria-labelledby="hero-title">
+        <section class="hero" aria-labelledby="hero-title">
             <div class="container">
-                <h1 id="hero-title" class="hero__title">Welcome to Qura Tech</h1>
-                <p class="hero__subtitle">Building digital futures through innovative technology solutions</p>
-                <a href="#services" class="btn btn--primary">Explore Our Work</a>
-                <div id="threejs-container" class="threejs-container" aria-hidden="false"></div>
+                <div class="hero__content">
+                    <h1 id="hero-title">Protecting People.<br>Securing Businesses.</h1>
+                    <p class="hero__subtitle">Mulapet Security Services provides comprehensive security, logistics, and facility management solutions across Kenya. We deliver peace of mind through professional, reliable services.</p>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <a href="contact-us.html" class="btn btn--primary">Request a Quote</a>
+                        <a href="our-services.html" class="btn btn--secondary">View Services</a>
+                    </div>
+                </div>
+                <div class="threejs-container" aria-hidden="true">
+                    <div class="threejs-scene" id="threejs-scene" style="height: 100%; display: flex; align-items: center; justify-content: center; color: var(--color-light);">
+                        <div style="text-align: center; padding: 2rem;">
+                            <div style="font-size: 3rem; margin-bottom: 1rem;">🛡️</div>
+                            <p style="opacity: 0.8;">3D Security Visualization<br>Click to explore</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section class="section section--value-prop" aria-labelledby="value-prop-title">
-    <div class="container">
-      <h2 id="value-prop-title" class="section__title">Value Proposition</h2>
-      <div class="section__content">
-        <div class="features-grid">
-        <div class="feature">
-          <h3>Innovation</h3>
-          <p>Cutting-edge solutions for modern businesses</p>
-        </div>
-        <div class="feature">
-          <h3>Quality</h3>
-          <p>Enterprise-grade reliability in every line of code</p>
-        </div>
-        <div class="feature">
-          <h3>Partnership</h3>
-          <p>Collaborative approach to technology challenges</p>
-        </div>
-      </div>
-      </div>
-    </div>
-  </section><section class="section section--testimonials" aria-labelledby="testimonials-title">
-    <div class="container">
-      <h2 id="testimonials-title" class="section__title">Testimonials</h2>
-      <div class="section__content">
-        <div class="testimonials-list">
-        <blockquote>
-          <p>"Kortek delivered our platform ahead of schedule with exceptional quality. Their technical expertise and proactive communication made the entire process seamless."</p>
-          <footer>— Sarah Johnson, CTO at TechCorp Solutions</footer>
-        </blockquote>
-        <blockquote>
-          <p>"The Three.js 3D hero implementation elevated our website’s engagement by 40%. The team’s creativity and technical skills are truly impressive."</p>
-          <footer>— Michael Chen, Creative Director at DesignStudio</footer>
-        </blockquote>
-      </div>
-      </div>
-    </div>
-  </section><section class="section section--scene" aria-labelledby="scene-title">
-    <div class="container">
-      <h2 id="scene-title" class="section__title">Interactive 3D Experience</h2>
-      <div class="section__content">
-        <div class="threejs-scene" id="threejs-scene" style="height: 400px; margin-top: 2rem; cursor: pointer;"></div>
-        <p style="margin-top: 1rem; color: #666; font-size: 0.9rem;">3D viewer will initialize on interaction</p>
-      </div>
-    </div>
-  </section>
+        <!-- Value Proposition -->
+        <section class="section section--light" aria-labelledby="value-prop-title">
+            <div class="container">
+                <h2 id="value-prop-title">Why Choose Mulapet Security?</h2>
+                <div class="section__content">
+                    <div class="features-grid">
+                        <div class="card">
+                            <h3 class="card__title">Professional Expertise</h3>
+                            <p class="card__content">Veteran security professionals with extensive experience in corporate, residential, and event security across Kenya.</p>
+                        </div>
+                        <div class="card">
+                            <h3 class="card__title">24/7 Monitoring</h3>
+                            <p class="card__content">State-of-the-art CCTV monitoring and control room operations ensuring continuous protection for all clients.</p>
+                        </div>
+                        <div class="card">
+                            <h3 class="card__title">Integrated Solutions</h3>
+                            <p class="card__content">From security guards to access control systems, we provide end-to-end security and business support solutions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- Services Preview -->
+        <section aria-labelledby="services-title">
+            <div class="container">
+                <h2 id="services-title">Our Core Services</h2>
+                <div class="section__content">
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <h3>Private Security & Manned Guarding</h3>
+                            <p>Professional security personnel for corporate offices, residential estates, schools, and high-risk areas.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>Corporate & Residential Security</h3>
+                            <p>Custom security solutions tailored to protect businesses, residential properties, and sensitive facilities.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>VIP & Event Protection</h3>
+                            <p>Discreet, professional protection services for executives, diplomats, and high-profile events.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>CCTV, Alarms & Access Control</h3>
+                            <p>Integrated security technology solutions including installation, monitoring, and maintenance.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>Deliveries & Logistics Security</h3>
+                            <p>Secure courier services, package handling, and logistics support for corporate clients.</p>
+                        </div>
+                        <div class="service-card">
+                            <h3>Facility & Property Management</h3>
+                            <p>Comprehensive facility management including cleaning, maintenance, and administrative support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section" aria-labelledby="cta-title">
+            <div class="container">
+                <div style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); padding: 3rem; border-radius: 12px; text-align: center; color: var(--color-light);">
+                    <h2 id="cta-title">Ready to Secure Your Business?</h2>
+                    <p style="margin-bottom: 2rem; opacity: 0.95;">Contact us today for a free consultation and custom security solution.</p>
+                    <a href="contact-us.html" class="btn" style="background-color: var(--color-light); color: var(--color-secondary); font-weight: 600;">Contact Us Now</a>
+                </div>
+            </div>
+        </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer" role="contentinfo">
         <div class="container">
             <div class="footer__brand">
-                <h3 class="footer__title">Mulapet Security Services</h3>
+                <h3 class="footer__title">MULAPET SECURITY</h3>
                 <p class="footer__tagline">Protecting People. Securing Businesses. Delivering Solutions.</p>
             </div>
             <div class="footer__columns">
                 <div class="footer__column">
                     <h4 class="footer__column-title">Quick Links</h4>
                     <ul class="footer__list">
-                        <li><a href="index.html" class="footer__link">Home</a></li>
-                        
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about-us.html">About Us</a></li>
+                        <li><a href="our-services.html">Services</a></li>
+                        <li><a href="contact-us.html">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer__column">
-                    <h4 class="footer__column-title">Connect</h4>
-                    <div class="social-links">
+                    <h4 class="footer__column-title">Services</h4>
+                    <ul class="footer__list">
+                        <li><a href="security-solutions.html">Security Solutions</a></li>
+                        <li><a href="deliveries-&-logistics.html">Deliveries & Logistics</a></li>
+                        <li><a href="facility-management.html">Facility Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title">Contact</h4>
+                    <p>📍 Nairobi, Kenya</p>
+                    <p>📞 +254 700 000 000</p>
+                    <p>📧 info@mulapetsecurity.co.ke</p>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title">Follow Us</h4>
+                    <div>
+                        <a href="https://wa.me/254700000000" class="social-link" aria-label="WhatsApp">💬</a>
                         <a href="#" class="social-link" aria-label="LinkedIn">🔗</a>
-                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="Facebook">f</a>
                     </div>
                 </div>
             </div>
         </div>
         <div class="footer__bottom">
-            <p>&copy; 2026 Mulapet Security Services. All rights reserved.</p>
+            <p>&copy; 2026 Mulapet Security Services. All rights reserved. | <a href="privacy-policy.html" style="color: #B0B0B0;">Privacy Policy</a> | <a href="terms-of-service.html" style="color: #B0B0B0;">Terms of Service</a></p>
         </div>
     </footer>
 
     <script src="js/main.js"></script>
-    <script src="js/three-hero.js"></script>
-<script src="js/gsap-animations.js"></script>
-<script src="js/form-handler.js"></script>
 </body>
 </html>

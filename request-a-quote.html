@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Request a Quote</title>
-    <meta name="description" content="Mulapet Security Services provides professional security, logistics, facility management and corporate support services across Kenya. Manned guarding, CCTV, VIP protection, deliveries and more.">
-    <meta property="og:title" content="Request a Quote | Mulapet Security Services">
-    <meta property="og:description" content="Mulapet Security Services provides professional security, logistics, facility management and corporate support services across Kenya. Manned guarding, CCTV, VIP protection, deliveries and more.">
+    <title>Request a Quote - Mulapet Security Services</title>
+    <meta name="description" content="Request a free, no-obligation quote for Mulapet Security Services. Get a custom security solution for your business.">
+    <meta property="og:title" content="Request a Quote - Mulapet Security Services">
+    <meta property="og:description" content="Get a free quote for security services.">
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="css/style.css">
-    
 </head>
 <body>
     <header class="header" role="banner">
         <div class="container">
-            <a href="index.html" class="logo" aria-label="Mulapet Security Services - Home">Mulapet Security Services</a>
+            <a href="index.html" class="logo">MULAPET</a>
             <nav class="nav" role="navigation" aria-label="Main navigation">
                 <ul class="nav__list" id="nav-list">
-                    <li><a href="index.html" class="nav__link">Home</a></li>
-                    
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="contact-us.html">Contact</a></li>
+                    <li><a href="request-a-quote.html" class="nav__link" aria-current="page">Request a Quote</a></li>
                 </ul>
                 <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-list">☰</button>
             </nav>
@@ -26,39 +26,112 @@
     </header>
 
     <main class="main" role="main">
-        <section class="hero hero--default" aria-labelledby="hero-title">
+        <section class="section section--light" aria-labelledby="hero-title">
             <div class="container">
-                <h1 id="hero-title" class="hero__title">Request a Quote</h1>
-                <p class="hero__subtitle">Establish Mulapet Security Services as a premier security and business solutions provider with a professional, authorita</p>
-                <a href="#services" class="btn btn--primary">Learn More</a>
-                <div id="threejs-container" class="threejs-container" aria-hidden="true"></div>
+                <h1 id="hero-title">Request a Free Quote</h1>
+                <p class="hero__subtitle">Get a custom security solution for your business with no obligation. Our team will contact you within 2 hours.</p>
             </div>
         </section>
 
-        
+        <section aria-labelledby="quote-form-title">
+            <div class="container">
+                <h2 id="quote-form-title">Free Consultation & Custom Quote</h2>
+                <div class="section__content">
+                    <form class="contact-form" id="quoteForm" action="https://formspree.io/f/your-form-id" method="POST">
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                            <input type="text" name="name" placeholder="Your Full Name" required style="width: 100%;">
+                            <input type="email" name="email" placeholder="Your Email Address" required style="width: 100%;">
+                        </div>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+                            <input type="tel" name="phone" placeholder="Phone Number" required style="width: 100%;">
+                            <input type="text" name="company" placeholder="Company/Organization Name" required style="width: 100%;">
+                        </div>
+                        <input type="text" name="location" placeholder="Business Location (City/Estate)" required style="width: 100%; margin-bottom: 1rem;">
+                        <select name="service-needed" required style="width: 100%; margin-bottom: 1rem;">
+                            <option value="" disabled selected>Select service needed</option>
+                            <option value="manned-guarding">Private Security & Manned Guarding</option>
+                            <option value="corporate-security">Corporate Security</option>
+                            <option value="vip-protection">VIP & Event Protection</option>
+                            <option value="cctv-alarms">CCTV, Alarms & Access Control</option>
+                            <option value="logistics">Logistics & Delivery Security</option>
+                            <option value="facility-management">Facility & Property Management</option>
+                            <option value="corporate-support">Corporate Support Services</option>
+                        </select>
+                        <textarea name="details" placeholder="Please describe your security needs, location size, hours of operation, or any specific requirements..." rows="6" required style="width: 100%; margin-bottom: 1rem;"></textarea>
+                        <button type="submit" class="btn btn--primary">Get My Free Quote</button>
+                    </form>
+                </div>
+            </div>
+        </section>
 
+        <section class="section--light" aria-labelledby="quote-process-title">
+            <div class="container">
+                <h2 id="quote-process-title">Our Quote Process</h2>
+                <div class="section__content">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                        <div class="card">
+                            <div style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); height: 100px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--color-light); margin-bottom: 1rem;">
+                                <span style="font-size: 2rem;">1️⃣</span>
+                            </div>
+                            <h3>Free Consultation</h3>
+                            <p style="color: var(--color-gray);">We review your needs and schedule a free, no-obligation consultation.</p>
+                        </div>
+                        <div class="card">
+                            <div style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); height: 100px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--color-light); margin-bottom: 1rem;">
+                                <span style="font-size: 2rem;">2️⃣</span>
+                            </div>
+                            <h3>Onsite Assessment</h3>
+                            <p style="color: var(--color-gray);">Our expert visits your location to assess security needs and opportunities.</p>
+                        </div>
+                        <div class="card">
+                            <div style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); height: 100px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--color-light); margin-bottom: 1rem;">
+                                <span style="font-size: 2rem;">3️⃣</span>
+                            </div>
+                            <h3>Custom Solution</h3>
+                            <p style="color: var(--color-gray);">We design a custom solution tailored to your specific requirements and budget.</p>
+                        </div>
+                        <div class="card">
+                            <div style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); height: 100px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--color-light); margin-bottom: 1rem;">
+                                <span style="font-size: 2rem;">4️⃣</span>
+                            </div>
+                            <h3>Transparent Quote</h3>
+                            <p style="color: var(--color-gray);">Receive a detailed, transparent quote with no hidden fees or obligations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="guarantee-title">
+            <div class="container">
+                <div style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); padding: 3rem; border-radius: 12px; text-align: center; color: var(--color-light);">
+                    <h2 id="guarantee-title">No Obligation Guarantee</h2>
+                    <p style="margin-bottom: 1.5rem; opacity: 0.95;">Our free consultation and quote come with no commitment required. We believe in providing value before any agreement.</p>
+                    <p>You can compare our solution with other providers - we're confident in our expertise and service quality.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="footer" role="contentinfo">
         <div class="container">
             <div class="footer__brand">
-                <h3 class="footer__title">Mulapet Security Services</h3>
+                <h3 class="footer__title">MULAPET SECURITY</h3>
                 <p class="footer__tagline">Protecting People. Securing Businesses. Delivering Solutions.</p>
             </div>
             <div class="footer__columns">
                 <div class="footer__column">
                     <h4 class="footer__column-title">Quick Links</h4>
                     <ul class="footer__list">
-                        <li><a href="index.html" class="footer__link">Home</a></li>
-                        
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="our-services.html">Services</a></li>
+                        <li><a href="request-a-quote.html">Request Quote</a></li>
                     </ul>
                 </div>
                 <div class="footer__column">
-                    <h4 class="footer__column-title">Connect</h4>
-                    <div class="social-links">
-                        <a href="#" class="social-link" aria-label="LinkedIn">🔗</a>
-                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
-                    </div>
+                    <h4 class="footer__column-title">Contact</h4>
+                    <p>📍 Nairobi, Kenya</p>
+                    <p>📞 +254 700 000 000</p>
                 </div>
             </div>
         </div>
@@ -68,6 +141,5 @@
     </footer>
 
     <script src="js/main.js"></script>
-    
 </body>
 </html>
