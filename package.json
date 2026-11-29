@@ -1,7 +1,7 @@
 {
-  "name": "mulapet-security-services-1795920932981",
+  "name": "mulapet-security-website",
   "version": "1.0.0",
-  "description": "Mulapet Security Services - premium tier",
+  "description": "Mulapet Security Services - Professional security website",
   "scripts": {
     "dev": "npx serve .",
     "validate": "node validate.js"
