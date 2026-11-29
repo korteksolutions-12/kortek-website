@@ -1,0 +1,13 @@
+{
+  "name": "mulapet-security-services-1795920932981",
+  "version": "1.0.0",
+  "description": "Mulapet Security Services - premium tier",
+  "scripts": {
+    "dev": "npx serve .",
+    "validate": "node validate.js"
+  },
+  "dependencies": {
+    "three": "^0.157.0",
+    "gsap": "^3.12.0"
+  }
+}
