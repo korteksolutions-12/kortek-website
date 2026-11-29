@@ -1,6 +1,1 @@
-# GitHub Pages build configuration
-# This file tells GitHub Pages to use a regular (non-Jekyll) build
-# For static HTML sites without a Jekyll processing step
-safe: true
-markdown: kramdown
-highlighter: rouge
+safe: false
